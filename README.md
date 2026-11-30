@@ -76,6 +76,18 @@ manually downloaded installer:
 --check            Check the environment and exit
 ```
 
+## Reusing an existing prefix
+
+If Fusion 360 is already installed in a Wine prefix, configure this project around
+it instead of downloading Fusion again:
+
+```bash
+./install.sh --prefix "$HOME/fusion-wine" --skip-install
+```
+
+The installer will still set up WebView2 (if missing), DXVK, URI handlers and the
+launcher for that prefix.
+
 ## Launch
 
 ```bash
